@@ -1,0 +1,80 @@
+{
+  "id": 9895094909,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"98.89552,-1.35927,98.89552,-1.35927",
+    "geom:latitude":-1.35927,
+    "geom:longitude":98.89552,
+    "gn:population":87623,
+    "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 8740094 (Kabupaten Kepulauan Mentawai): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/8740094"
+        },
+        {
+            "citation":"GeoNames division 8740094 (Kabupaten Kepulauan Mentawai): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/8740094"
+        },
+        {
+            "citation":"GeoNames division 8740094 (Kabupaten Kepulauan Mentawai): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/8740094"
+        },
+        {
+            "citation":"GeoNames division 8740094 (Kabupaten Kepulauan Mentawai): a level 2 division under GeoNames division 1626197 (Provinsi Sumatera Barat).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/8740094"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kepulauan Mentawai"
+    ],
+    "name:eng_x_variant":[
+        "Kabupaten Kepulauan Mentawai"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632203,
+        85672087,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":8740094
+    },
+    "wof:country":"ID",
+    "wof:geomhash":"e5a7bf24ccc27d76fa74008f23632133",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632203,
+            "county_id":9895094909,
+            "region_id":85672087
+        }
+    ],
+    "wof:id":9895094909,
+    "wof:lastmodified":1795895514,
+    "wof:name":"Kepulauan Mentawai",
+    "wof:parent_id":85672087,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-id",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    98.89552,
+    -1.35927,
+    98.89552,
+    -1.35927
+],
+  "geometry": {"coordinates":[98.89552,-1.35927],"type":"Point"}
+}

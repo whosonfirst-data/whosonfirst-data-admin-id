@@ -1,0 +1,80 @@
+{
+  "id": 9895094913,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"124.78992,-1.84578,124.78992,-1.84578",
+    "geom:latitude":-1.84578,
+    "geom:longitude":124.78992,
+    "gn:population":63231,
+    "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9828029 (Kabupaten Pulau Taliabu): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9828029"
+        },
+        {
+            "citation":"GeoNames division 9828029 (Kabupaten Pulau Taliabu): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9828029"
+        },
+        {
+            "citation":"GeoNames division 9828029 (Kabupaten Pulau Taliabu): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9828029"
+        },
+        {
+            "citation":"GeoNames division 9828029 (Kabupaten Pulau Taliabu): a level 2 division under GeoNames division 1958070 (North Maluku).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9828029"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Pulau Taliabu"
+    ],
+    "name:eng_x_variant":[
+        "Kabupaten Pulau Taliabu"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632203,
+        85672085,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9828029
+    },
+    "wof:country":"ID",
+    "wof:geomhash":"7533ec2900ce4faee595e03f8647d758",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632203,
+            "county_id":9895094913,
+            "region_id":85672085
+        }
+    ],
+    "wof:id":9895094913,
+    "wof:lastmodified":1795895514,
+    "wof:name":"Pulau Taliabu",
+    "wof:parent_id":85672085,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-id",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    124.78992,
+    -1.84578,
+    124.78992,
+    -1.84578
+],
+  "geometry": {"coordinates":[124.78992,-1.84578],"type":"Point"}
+}

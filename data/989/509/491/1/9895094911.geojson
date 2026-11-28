@@ -1,0 +1,80 @@
+{
+  "id": 9895094911,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"134.00313,-1.60532,134.00313,-1.60532",
+    "geom:latitude":-1.60532,
+    "geom:longitude":134.00313,
+    "gn:population":35949,
+    "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9827967 (Kabupaten Manokwari Selatan): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9827967"
+        },
+        {
+            "citation":"GeoNames division 9827967 (Kabupaten Manokwari Selatan): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9827967"
+        },
+        {
+            "citation":"GeoNames division 9827967 (Kabupaten Manokwari Selatan): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9827967"
+        },
+        {
+            "citation":"GeoNames division 9827967 (Kabupaten Manokwari Selatan): a level 2 division under GeoNames division 1996549 (Provinsi Papua Barat).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9827967"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Manokwari Selatan"
+    ],
+    "name:eng_x_variant":[
+        "Kabupaten Manokwari Selatan"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632203,
+        85672067,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9827967
+    },
+    "wof:country":"ID",
+    "wof:geomhash":"e83e0101c35d157cd82a9d5e25f91bb6",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632203,
+            "county_id":9895094911,
+            "region_id":85672067
+        }
+    ],
+    "wof:id":9895094911,
+    "wof:lastmodified":1795895514,
+    "wof:name":"Manokwari Selatan",
+    "wof:parent_id":85672067,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-id",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    134.00313,
+    -1.60532,
+    134.00313,
+    -1.60532
+],
+  "geometry": {"coordinates":[134.00313,-1.60532],"type":"Point"}
+}

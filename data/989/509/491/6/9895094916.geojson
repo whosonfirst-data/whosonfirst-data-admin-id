@@ -1,0 +1,80 @@
+{
+  "id": 9895094916,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"106.52257,-5.80308,106.52257,-5.80308",
+    "geom:latitude":-5.80308,
+    "geom:longitude":106.52257,
+    "gn:population":27749,
+    "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9849799 (Kabupaten Administrasi Kepulauan Seribu): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9849799"
+        },
+        {
+            "citation":"GeoNames division 9849799 (Kabupaten Administrasi Kepulauan Seribu): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9849799"
+        },
+        {
+            "citation":"GeoNames division 9849799 (Kabupaten Administrasi Kepulauan Seribu): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9849799"
+        },
+        {
+            "citation":"GeoNames division 9849799 (Kabupaten Administrasi Kepulauan Seribu): a level 2 division under GeoNames division 1642907 (Daerah Khusus Ibukota Jakarta).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9849799"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Kepulauan Seribu"
+    ],
+    "name:eng_x_variant":[
+        "Kabupaten Administrasi Kepulauan Seribu"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632203,
+        85672001,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9849799
+    },
+    "wof:country":"ID",
+    "wof:geomhash":"633519b016b7e6db8f5c15caf578cb83",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632203,
+            "county_id":9895094916,
+            "region_id":85672001
+        }
+    ],
+    "wof:id":9895094916,
+    "wof:lastmodified":1795895514,
+    "wof:name":"Kepulauan Seribu",
+    "wof:parent_id":85672001,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-id",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    106.52257,
+    -5.80308,
+    106.52257,
+    -5.80308
+],
+  "geometry": {"coordinates":[106.52257,-5.80308],"type":"Point"}
+}

@@ -1,0 +1,80 @@
+{
+  "id": 9895094917,
+  "type": "Feature",
+  "properties": {
+    "edtf:cessation":"uuuu",
+    "edtf:inception":"uuuu",
+    "geom:area":0.0,
+    "geom:area_square_m":0.0,
+    "geom:bbox":"115.38048,0.37822,115.38048,0.37822",
+    "geom:latitude":0.37822,
+    "geom:longitude":115.38048,
+    "gn:population":33535,
+    "iso:country":"ID",
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames division 9849855 (Kabupaten Mahakam Hulu): its name",
+            "property":"wof:name",
+            "url":"https://www.geonames.org/9849855"
+        },
+        {
+            "citation":"GeoNames division 9849855 (Kabupaten Mahakam Hulu): its point. GeoNames publishes no boundary.",
+            "property":"geometry",
+            "url":"https://www.geonames.org/9849855"
+        },
+        {
+            "citation":"GeoNames division 9849855 (Kabupaten Mahakam Hulu): its id",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/9849855"
+        },
+        {
+            "citation":"GeoNames division 9849855 (Kabupaten Mahakam Hulu): a level 2 division under GeoNames division 1641897 (Provinsi Kalimantan Timur).",
+            "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/9849855"
+        }
+    ],
+    "mz:is_current":1,
+    "name:eng_x_preferred":[
+        "Mahakam Hulu"
+    ],
+    "name:eng_x_variant":[
+        "Kabupaten Mahakam Hulu"
+    ],
+    "src:geom":"geonames",
+    "wof:belongsto":[
+        85632203,
+        85671977,
+        102191569
+    ],
+    "wof:breaches":[],
+    "wof:concordances":{
+        "gn:id":9849855
+    },
+    "wof:country":"ID",
+    "wof:geomhash":"8052f206c1014eff4bc21bfe128bdafc",
+    "wof:hierarchy":[
+        {
+            "continent_id":102191569,
+            "country_id":85632203,
+            "county_id":9895094917,
+            "region_id":85671977
+        }
+    ],
+    "wof:id":9895094917,
+    "wof:lastmodified":1795895514,
+    "wof:name":"Mahakam Hulu",
+    "wof:parent_id":85671977,
+    "wof:placetype":"county",
+    "wof:repo":"whosonfirst-data-admin-id",
+    "wof:superseded_by":[],
+    "wof:supersedes":[],
+    "wof:tags":[]
+},
+  "bbox": [
+    115.38048,
+    0.37822,
+    115.38048,
+    0.37822
+],
+  "geometry": {"coordinates":[115.38048,0.37822],"type":"Point"}
+}
