@@ -9,7 +9,19 @@
     "geom:bbox":"106.73833,-6.34278,106.73833,-6.34278",
     "geom:latitude":-6.34278,
     "geom:longitude":106.73833,
+    "gn:admin1_code":"30",
+    "gn:asciiname":"Pamulang",
+    "gn:country_code":"ID",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":1632937,
+    "gn:latitude":-6.34278,
+    "gn:longitude":106.73833,
+    "gn:modification_date":"2018-12-04",
+    "gn:name":"Pamulang",
     "gn:population":174557,
+    "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 102072687 (Tangerang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 1632937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1632937"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895092908,
-    "wof:lastmodified":1795747323,
+    "wof:lastmodified":1795932591,
     "wof:name":"Pamulang",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",

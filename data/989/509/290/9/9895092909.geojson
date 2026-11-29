@@ -9,7 +9,21 @@
     "geom:bbox":"109.30093,1.36259,109.30093,1.36259",
     "geom:latitude":1.36259,
     "geom:longitude":109.30093,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"6101",
+    "gn:asciiname":"Kota Sambas",
+    "gn:country_code":"ID",
+    "gn:dem":23,
+    "gn:elevation":15,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":13405902,
+    "gn:latitude":1.36259,
+    "gn:longitude":109.30093,
+    "gn:modification_date":"2025-07-11",
+    "gn:name":"Kota Sambas",
     "gn:population":57295,
+    "gn:timezone":"Asia/Ho_Chi_Minh",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -30,6 +44,11 @@
         {
             "citation":"The hierarchy of WOF county 102073541 (Sambas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13405902: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13405902"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +75,7 @@
         }
     ],
     "wof:id":9895092909,
-    "wof:lastmodified":1795747323,
+    "wof:lastmodified":1795932591,
     "wof:name":"Kota Sambas",
     "wof:parent_id":102073541,
     "wof:placetype":"locality",
