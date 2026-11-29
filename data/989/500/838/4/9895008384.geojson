@@ -9,7 +9,20 @@
     "geom:bbox":"106.71789,-6.28862,106.71789,-6.28862",
     "geom:latitude":-6.28862,
     "geom:longitude":106.71789,
+    "gn:admin1_code":"33",
+    "gn:admin2_code":"3674",
+    "gn:asciiname":"South Tangerang",
+    "gn:country_code":"ID",
+    "gn:dem":39,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":8581443,
+    "gn:latitude":-6.28862,
+    "gn:longitude":106.71789,
+    "gn:modification_date":"2026-06-11",
+    "gn:name":"South Tangerang",
     "gn:population":1429529,
+    "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -30,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF county 102072687 (Tangerang), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 8581443: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8581443"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +74,7 @@
         }
     ],
     "wof:id":9895008384,
-    "wof:lastmodified":1795732831,
+    "wof:lastmodified":1795932591,
     "wof:name":"South Tangerang",
     "wof:parent_id":102072687,
     "wof:placetype":"locality",
