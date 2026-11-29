@@ -9,6 +9,18 @@
     "geom:bbox":"129.378677,-9.13134,141.021805,-1.1948",
     "geom:latitude":-6.662143,
     "geom:longitude":139.539102,
+    "gn:admin1_code":"PS",
+    "gn:asciiname":"South Papua",
+    "gn:country_code":"ID",
+    "gn:dem":1,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12503513,
+    "gn:latitude":-8.4989,
+    "gn:longitude":140.42759,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"South Papua",
+    "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First county records Merauke (102072939), Mappi (102073195), Asmat (102073423), Boven Digoel (1108796879). Each member is assigned to the province that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. The assignment agrees with the regencies each statute lists.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12503513: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503513"
         }
     ],
     "mz:hierarchy_label":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895008358,
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1795932591,
     "wof:name":"Papua Selatan",
     "wof:parent_id":85632203,
     "wof:placetype":"region",

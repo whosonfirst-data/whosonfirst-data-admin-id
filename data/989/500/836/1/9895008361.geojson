@@ -9,6 +9,18 @@
     "geom:bbox":"129.294861,-2.29164,132.987895,1.07274",
     "geom:latitude":-1.14232,
     "geom:longitude":131.749878,
+    "gn:admin1_code":"PD",
+    "gn:asciiname":"Southwest Papua",
+    "gn:country_code":"ID",
+    "gn:dem":114,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12503510,
+    "gn:latitude":-0.87125,
+    "gn:longitude":131.28162,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Southwest Papua",
+    "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First county records Sorong Selatan (102072635), Sorong (102072725), Maybrat (1108796861), Raja Ampat (1108796863), Tambrauw (1108796865). Each member is assigned to the province that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. The assignment agrees with the regencies each statute lists.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12503510: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503510"
         }
     ],
     "mz:hierarchy_label":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895008361,
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1795932591,
     "wof:name":"Papua Barat Daya",
     "wof:parent_id":85632203,
     "wof:placetype":"region",

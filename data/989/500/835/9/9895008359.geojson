@@ -9,6 +9,18 @@
     "geom:bbox":"134.64488,-5.1921,138.119791,-2.68465",
     "geom:latitude":-3.89014,
     "geom:longitude":136.534618,
+    "gn:admin1_code":"PT",
+    "gn:asciiname":"Central Papua",
+    "gn:country_code":"ID",
+    "gn:dem":1,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12503511,
+    "gn:latitude":-3.36366,
+    "gn:longitude":135.51232,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Central Papua",
+    "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The union of the Who's On First county records Nabire (102072955), Paniai (102073507), Deiyai (1108796873), Dogiyai (1108796875), Intan Jaya (1108796881), Mimika (1108796891), Puncak (1108796897), Puncak Jaya (1108796899). Each member is assigned to the province that GeoNames files most of the populated places inside its boundary under, counted on 2026-11-26. The assignment agrees with the regencies each statute lists.",
             "property":"geometry"
+        },
+        {
+            "citation":"GeoNames row 12503511: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12503511"
         }
     ],
     "mz:hierarchy_label":1,
@@ -63,7 +80,7 @@
         }
     ],
     "wof:id":9895008359,
-    "wof:lastmodified":1795729658,
+    "wof:lastmodified":1795932591,
     "wof:name":"Papua Tengah",
     "wof:parent_id":85632203,
     "wof:placetype":"region",
