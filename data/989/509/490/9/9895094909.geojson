@@ -9,7 +9,21 @@
     "geom:bbox":"98.59668,-4.016273,101.054111,-0.905878",
     "geom:latitude":-1.851427,
     "geom:longitude":99.338523,
+    "gn:admin1_code":"24",
+    "gn:admin2_code":"1301",
+    "gn:asciiname":"Kabupaten Kepulauan Mentawai",
+    "gn:country_code":"ID",
+    "gn:dem":183,
+    "gn:elevation":201,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":8740094,
+    "gn:latitude":-1.35927,
+    "gn:longitude":98.89552,
+    "gn:modification_date":"2023-06-20",
+    "gn:name":"Kabupaten Kepulauan Mentawai",
     "gn:population":87623,
+    "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -31,6 +45,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B86355072671334. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 8740094: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8740094"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +80,7 @@
         }
     ],
     "wof:id":9895094909,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Kepulauan Mentawai",
     "wof:parent_id":85672087,
     "wof:placetype":"county",

@@ -9,7 +9,20 @@
     "geom:bbox":"129.307709,-2.236647,131.337647,0.582235",
     "geom:latitude":-0.900148,
     "geom:longitude":130.57428,
+    "gn:admin1_code":"PD",
+    "gn:admin2_code":"9108",
+    "gn:asciiname":"Kabupaten Raja Ampat",
+    "gn:country_code":"ID",
+    "gn:dem":91,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":1630210,
+    "gn:latitude":-1.86521,
+    "gn:longitude":130.06648,
+    "gn:modification_date":"2023-06-17",
+    "gn:name":"Kabupaten Raja Ampat",
     "gn:population":64141,
+    "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -31,6 +44,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B90221566890304. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 1630210: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/1630210"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094906,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Raja Ampat",
     "wof:parent_id":9895008361,
     "wof:placetype":"county",

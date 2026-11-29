@@ -9,7 +9,21 @@
     "geom:bbox":"107.722992,2.455492,109.163965,4.797765",
     "geom:latitude":3.785915,
     "geom:longitude":108.264799,
+    "gn:admin1_code":"40",
+    "gn:admin2_code":"2103",
+    "gn:asciiname":"Kabupaten Natuna",
+    "gn:country_code":"ID",
+    "gn:dem":107,
+    "gn:elevation":229,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":8740093,
+    "gn:latitude":4.71417,
+    "gn:longitude":107.97639,
+    "gn:modification_date":"2023-06-18",
+    "gn:name":"Kabupaten Natuna",
     "gn:population":81495,
+    "gn:timezone":"Asia/Jakarta",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -31,6 +45,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B6637644559706. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 8740093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/8740093"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +80,7 @@
         }
     ],
     "wof:id":9895094908,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Natuna",
     "wof:parent_id":85672049,
     "wof:placetype":"county",

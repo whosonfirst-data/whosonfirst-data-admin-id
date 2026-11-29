@@ -9,7 +9,20 @@
     "geom:bbox":"116.006372,0.016064,118.988995,1.845109",
     "geom:latitude":0.957727,
     "geom:longitude":117.138416,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"6404",
+    "gn:asciiname":"Kabupaten Kutai Timur",
+    "gn:country_code":"ID",
+    "gn:dem":25,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9846668,
+    "gn:latitude":1.03769,
+    "gn:longitude":117.83112,
+    "gn:modification_date":"2023-06-28",
+    "gn:name":"Kabupaten Kutai Timur",
     "gn:population":425613,
+    "gn:timezone":"Asia/Makassar",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -31,6 +44,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B75924443266043. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 9846668: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9846668"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094915,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Kutai Timur",
     "wof:parent_id":85671977,
     "wof:placetype":"county",

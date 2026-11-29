@@ -9,7 +9,20 @@
     "geom:bbox":"133.652313,-2.022638,134.279739,-1.19186",
     "geom:latitude":-1.594177,
     "geom:longitude":133.972089,
+    "gn:admin1_code":"39",
+    "gn:admin2_code":"9111",
+    "gn:asciiname":"Kabupaten Manokwari Selatan",
+    "gn:country_code":"ID",
+    "gn:dem":556,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9827967,
+    "gn:latitude":-1.60532,
+    "gn:longitude":134.00313,
+    "gn:modification_date":"2023-06-26",
+    "gn:name":"Kabupaten Manokwari Selatan",
     "gn:population":35949,
+    "gn:timezone":"Asia/Jayapura",
     "iso:country":"ID",
     "mailwoman:sources":[
         {
@@ -31,6 +44,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B90822416479405. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 9827967: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9827967"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +79,7 @@
         }
     ],
     "wof:id":9895094911,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Manokwari Selatan",
     "wof:parent_id":85672067,
     "wof:placetype":"county",

@@ -9,6 +9,18 @@
     "geom:bbox":"106.383126,-6.040159,106.847885,-5.184322",
     "geom:latitude":-5.700151,
     "geom:longitude":106.579356,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"3101",
+    "gn:asciiname":"Kabupaten Administrasi Kepulauan Seribu",
+    "gn:country_code":"ID",
+    "gn:dem":5,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM2",
+    "gn:geonameid":9849799,
+    "gn:latitude":-5.80308,
+    "gn:longitude":106.52257,
+    "gn:modification_date":"2023-06-21",
+    "gn:name":"Kabupaten Administrasi Kepulauan Seribu",
     "gn:population":27749,
     "iso:country":"ID",
     "mailwoman:sources":[
@@ -31,6 +43,11 @@
             "citation":"Badan Pusat Statistik (Statistics Indonesia), subnational administrative boundaries of 2020, published by the UN Office for the Coordination of Humanitarian Affairs on HDX as cod-ab-idn, as geoBoundaries release IDN-ADM2-22746128 reproduces them. Feature 22746128B63742079715926. License: CC BY-IGO. The HDX dataset cod-ab-idn, read on 2026-11-29, states \"Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO)\" and Badan Pusat Statistik as the source.",
             "property":"geometry",
             "url":"https://data.humdata.org/dataset/cod-ab-idn"
+        },
+        {
+            "citation":"GeoNames row 9849799: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/9849799"
         }
     ],
     "mz:is_current":1,
@@ -61,7 +78,7 @@
         }
     ],
     "wof:id":9895094916,
-    "wof:lastmodified":1795925824,
+    "wof:lastmodified":1795932591,
     "wof:name":"Kepulauan Seribu",
     "wof:parent_id":85672001,
     "wof:placetype":"county",
